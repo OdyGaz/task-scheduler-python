@@ -1,0 +1,24 @@
+# SQLite βάση δεδομένων και βοηθητικά αρχεία (ΑΓΝΟΗΣΗ)
+tasks.db
+tasks.db-wal
+tasks.db-shm
+
+# Python προσωρινά αρχεία (Caches)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Εικονικό περιβάλλον (Poetry / local virtual environments)
+.venv/
+venv/
+ENV/
+
+# Ρυθμίσεις των IDEs (VS Code, PyCharm)
+.vscode/
+.idea/
+
+# Αρχεία συστήματος (Windows & macOS)
+.DS_Store
+Thumbs.db
